@@ -19,6 +19,3 @@ elif categoría == "ropa":
            
 else:
          print("categoría no válida")   
-          
-#ejecutar programa
-menu()
